@@ -87,8 +87,8 @@ python main.py \
 
 The SaD (Sparse and Dense) framework combines two complementary approaches:
 
-1. **Sparse View (SLIM)**: Captures neighborhood-based item similarities, excelling at popular item recommendations
-2. **Dense View (Embeddings)**: Learns latent representations, better generalizing to long-tail items
+1. **Sparse View (SLIM)**: Captures neighborhood-based item similarities, excelling at long-tail recommendations
+2. **Dense View (Embeddings)**: Learns latent representations, performing well across all items
 3. **Fusion**: Intelligently merges predictions from both views using Signal-to-Noise Ratio (SNR) analysis
 
 This dual approach addresses the trade-off between coverage and accuracy in recommendation systems.
